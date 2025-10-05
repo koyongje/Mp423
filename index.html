@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MP4 → MP3 Converter for Windows</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="window">
+    <div class="titlebar">
+      <div class="traffic-lights">
+        <span class="traffic-light close"></span>
+        <span class="traffic-light minimize"></span>
+        <span class="traffic-light maximize"></span>
+      </div>
+      <div class="title">MP4 → MP3 Converter for Windows</div>
+    </div>
+
+    <div class="content">
+      <div class="folder-section">
+        <button id="selectFolder" class="btn-secondary">Select Folder</button>
+        <span class="label">Folder:</span>
+        <select id="folderDropdown" class="folder-dropdown">
+          <option value="">C:\Users\Videos\</option>
+        </select>
+      </div>
+
+      <button id="startConversion" class="btn-primary" disabled>Start Conversion</button>
+
+      <div class="progress-section">
+        <div class="progress-bar">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+        <span id="progressText" class="progress-text">0%</span>
+      </div>
+
+      <div id="currentFile" class="current-file"></div>
+
+      <div class="log-section">
+        <div class="log-title">Conversion Log:</div>
+        <div id="logContent" class="log-content"></div>
+      </div>
+
+      <div id="completionMessage" class="completion-message" style="display: none;">
+        <svg class="checkmark" viewBox="0 0 24 24">
+          <path fill="#34C759" d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+        </svg>
+        <span>Conversion Complete!</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
